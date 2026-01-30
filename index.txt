@@ -6,4 +6,10 @@ en crear
 
 repositorio
 
-usando Git
+usando 
+
+ por medio de
+
+ la consola de
+
+ gitbash
